@@ -2,21 +2,17 @@
 
 # Para Pack | iOS 27 Icon Pack for Android
 
-[![Download latest APK](https://img.shields.io/badge/Download_Latest_APK-176B47?style=for-the-badge&logo=android&logoColor=white)](https://github.com/harshpreeetsingh/para-pack/releases/latest/download/Para-Pack.apk)
+[![Download latest APK](https://img.shields.io/badge/Download_Latest_APK-176B47?style=for-the-badge&logo=android&logoColor=white)](https://github.com/harshpreeetsingh/iOS-27-Icon-Pack/releases/latest/download/Para-Pack.apk)
 <!-- Include Para-Pack.apk in each new release to keep this button working. -->
 
-Just the best iOS icon pack available anywhere.
+I wanted the iOS look on my Android home screen, so I made Para Pack. Browse the icons first, then apply them with a compatible launcher.
 
-After hours of searching and disappointment, I created my own.
-
-Inspired by the official iOS 27 c.
-
-No fake icons. No clutter.
-
-[Release notes](https://github.com/harshpreeetsingh/para-pack/releases/latest)
+[Release notes](https://github.com/harshpreeetsingh/iOS-27-Icon-Pack/releases/latest)
 
 <p align="center">
-  <img src="screenshots/home.png" alt="Para Pack home and icon artwork" width="230">
+  <img src="screenshots/home.png" alt="Para Pack home and icon artwork" width="28%">
+  <img src="screenshots/browse.png" alt="Browse matching app icons" width="28%">
+  <img src="screenshots/apply.png" alt="Apply Para Pack with a launcher" width="28%">
 </p>
 
 ## What I worked on
@@ -27,6 +23,12 @@ No fake icons. No clutter.
 ## How to use it
 
 Open **Browse icons** to see the collection or **Apply pack** to find a compatible launcher. Some launchers apply icon packs from their own appearance settings. Para Pack applies artwork to matching apps only. Icon shape and color for other apps depend on your launcher settings.
+
+## Missing an icon?
+
+[Check existing reports or open an issue](https://github.com/harshpreeetsingh/iOS-27-Icon-Pack/issues). Include the app’s Play Store link, your launcher and the Para Pack version. If an icon changed back to the default after an update, mention which app updated and what you saw.
+
+If you use Para Pack, a ⭐ on GitHub helps others find it.
 
 ## Build from source
 
