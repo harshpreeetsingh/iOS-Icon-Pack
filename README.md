@@ -33,3 +33,7 @@ If you use Para Pack, a ⭐ on GitHub helps others find it.
 ## Build from source
 
 Use Android Studio with JDK 17 and Android SDK 36, or run `./gradlew assembleDebug`. The debug APK is written to `app/build/outputs/apk/debug/`.
+
+## Community
+
+[Join the Discord](https://discord.gg/yzRuSd8bgT) for setup help, troubleshooting and ideas. Mention **iOS-Icon-Pack** in **#app-support**. Use GitHub Issues for reproducible bugs and report security concerns privately.
