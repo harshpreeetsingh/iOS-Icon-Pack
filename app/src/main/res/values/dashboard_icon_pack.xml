@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
 
-    <!-- YOUR ICON PACK NAME -->
     <string name="app_name">Para Pack</string>
 
     <string name="theme_title">Para Pack</string>
@@ -12,10 +11,10 @@
     <string name="developerName">Harshpreet Singh</string>
     <string name="authorName">Harshpreet Singh</string>
 
-    <string name="authorLink"></string>
-    <string name="developer_link"></string>
+    <string name="authorLink">https://github.com/harshpreeetsingh</string>
+    <string name="developer_link">https://github.com/harshpreeetsingh</string>
 
-    <string name="theme_description">Full-colour app icons from official Apple App Store artwork.</string>
+    <string name="theme_description">iOS-inspired app icons for Android launchers.</string>
     <string name="theme_info">Full-color Android icon pack.</string>
     <string name="theme_ad_msg">Full-color Android icon pack.</string>
 

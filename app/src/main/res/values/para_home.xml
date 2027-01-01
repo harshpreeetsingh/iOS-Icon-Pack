@@ -4,7 +4,6 @@
         <item name="android:windowBackground">@color/para_midnight</item>
         <item name="android:statusBarColor">@android:color/transparent</item>
         <item name="android:navigationBarColor">@android:color/transparent</item>
-        <item name="android:windowLightStatusBar">false</item>
     </style>
     <style name="Para.Action" parent="">
         <item name="android:layout_width">match_parent</item>

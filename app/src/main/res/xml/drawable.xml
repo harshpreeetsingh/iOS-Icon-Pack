@@ -340,4 +340,8 @@
   <item drawable="custom_dream_road" />
   <item drawable="custom_fortnite" />
   <item drawable="custom_bump" />
+  <item drawable="remaining_com_google_android_calculator" />
+  <item drawable="remaining_com_google_android_calendar" />
+  <item drawable="remaining_com_google_android_contacts" />
+  <item drawable="remaining_com_google_android_deskclock" />
 </resources>

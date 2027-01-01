@@ -50,6 +50,11 @@ android {
 
 dependencies {
     implementation("com.github.Donnnno:candybar-foss:3.23.0")
+    // CandyBar publishes these UI libraries as runtime-only, so declare them
+    // here for layouts that reference RecyclerView, CardView, and Material views.
+    implementation("androidx.recyclerview:recyclerview:1.4.0")
+    implementation("androidx.cardview:cardview:1.0.0")
+    implementation("com.google.android.material:material:1.13.0")
 }
 
 val copyXMLs = tasks.register<Copy>("copyXMLs") {
