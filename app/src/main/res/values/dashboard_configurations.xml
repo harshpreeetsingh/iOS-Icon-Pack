@@ -8,8 +8,7 @@
     <!--
         CONFIG: DEFAULT THEME
     -->
-    <!-- Use dark theme as the default theme -->
-    <bool name="use_dark_theme">false</bool>
+    <bool name="use_dark_theme">true</bool>
 
 
     <!--
@@ -67,7 +66,7 @@
     <!-- Link to your app's main page. It will be used when your user shares your app using "Share" button.
         Leave this empty to disable the "Share" button.
         You can use special keyword `{{packageName}}`, `{{packageName}}` will be replaced with your app's package name -->
-    <string name="share_link"></string>
+    <string name="share_link">https://harshpreeetsingh.github.io/iOS-Icon-Pack/</string>
 
     <!-- Enable "Check for update" button.
         It needs the option "config_json" to be configured in order to work -->

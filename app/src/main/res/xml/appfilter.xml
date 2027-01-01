@@ -590,4 +590,9 @@
   <item component="ComponentInfo{com.TenebryFox.DreamRoadMultiplayer/com.unity3d.player.UnityPlayerActivity}" drawable="custom_dream_road" />
   <item component="ComponentInfo{com.epicgames.fortnite/com.epicgames.unreal.SplashActivity}" drawable="custom_fortnite" />
   <item component="ComponentInfo{co.amo.android.location/co.amo.location.Launch}" drawable="custom_bump" />
+  <item component="ComponentInfo{com.google.android.calculator/com.android.calculator2.Calculator}" drawable="remaining_com_google_android_calculator" />
+  <item component="ComponentInfo{com.google.android.calendar/com.android.calendar.AllInOneActivity}" drawable="remaining_com_google_android_calendar" />
+  <item component="ComponentInfo{com.google.android.calendar/com.android.calendar.LaunchActivity}" drawable="remaining_com_google_android_calendar" />
+  <item component="ComponentInfo{com.google.android.contacts/com.android.contacts.activities.PeopleActivity}" drawable="remaining_com_google_android_contacts" />
+  <item component="ComponentInfo{com.google.android.deskclock/com.android.deskclock.DeskClock}" drawable="remaining_com_google_android_deskclock" />
 </resources>
